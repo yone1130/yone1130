@@ -1,6 +1,6 @@
 # Hi👋 I'm よね/Yone
 
-I'm a application developer and music creator from Japan.
+I'm an application developer and music creator from Japan.
 
 ## My GitHub Stats
 
